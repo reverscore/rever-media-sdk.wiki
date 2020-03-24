@@ -1,4 +1,3 @@
-# Supported File Types
 ## Image
 * image/jpg
 * image/jpeg
