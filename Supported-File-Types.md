@@ -20,6 +20,7 @@
 * text/csv
 * application/pdf
 * application/zip
+* application/x-zip-compressed
 * application/vnd.ms-powerpoint
 * application/vnd.openxmlformats-officedocument.presentationml.presentation
 * application/vnd.ms-excel
